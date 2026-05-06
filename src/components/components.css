@@ -1,0 +1,93 @@
+.customerform_maincontainer{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background-color: gray;
+    background: url("https://static.vecteezy.com/system/resources/thumbnails/024/076/945/small_2x/luxury-top-view-3d-wallpapergraphy-jewellery-flowers-with-branches-and-matellic-detailed-butterflies-flat-metallic-white-background-ai-generative-digital-illustrations-photo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.customerform_incontainer{
+    width: 50%;
+    background-color: rgba(0, 0, 0, 0.322);
+    color: white;
+    margin-top: 10px;
+    padding: 40px;
+    box-shadow: 0 0 15px white;
+    border-radius: 8px;
+    height: 450px;
+}
+.customerform_incontainer input{
+    width: 80%;
+    height: 10px;
+    padding: 18px;
+    border-radius: 7px;
+    border: 0cap;
+    margin: auto;
+    display: block;
+}
+
+.customerform_incontainer button{
+    width: 80%;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    margin: auto;
+    display: block;
+    font-size: 20px;
+    cursor: pointer;
+    border: 0cap;
+}
+.added{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    /* margin: 10px; */
+}
+.added h2 {
+    margin: 0;
+}
+.added button {
+    margin-left: auto;
+}
+.list_maincontainer{
+   height: 100vh;
+    background-color: gray;
+    background: url("https://static.vecteezy.com/system/resources/thumbnails/024/076/945/small_2x/luxury-top-view-3d-wallpapergraphy-jewellery-flowers-with-branches-and-matellic-detailed-butterflies-flat-metallic-white-background-ai-generative-digital-illustrations-photo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+
+}
+.list_incontainer{
+    width: 50%;
+   margin: auto;
+     
+    background-color: rgba(0, 0, 0, 0.322);
+    color: white;
+    padding: 40px;
+    box-shadow: 0 0 15px white;
+    border-radius: 8px;
+    height: 450px;
+}
+.list_incontainer button{
+    /* width: 80%;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    margin: auto;
+    display: block;
+    font-size: 20px;
+    cursor: pointer;
+    border: 0cap; */
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: 0cap;
+    border-radius: 7px;
+    cursor: pointer;
+}
